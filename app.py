@@ -1,6 +1,7 @@
 # ----------------------------------------------------------
 # FAKE NEWS DETECTION – STREAMLIT APP
-# Models: Logistic Regression + Naive Bayes
+# Models: Logistic Regression and Naive Bayes
+#Author: Trivenee Badgujar
 # ----------------------------------------------------------
 
 import streamlit as st
